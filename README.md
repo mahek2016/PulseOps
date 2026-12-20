@@ -158,3 +158,15 @@ Code0 setup and integration were attempted during development. However, the exte
 ## Repository
 
 GitHub: https://github.com/mahek2016/PulseOps
+## Application Screenshots
+
+## Application Screenshots
+
+### Dashboard
+![PulseOps Dashboard](screenshots/dashboard.png)
+
+### Incident Management
+![PulseOps Incident Management](screenshots/incident.png)
+
+### Service Management
+![PulseOps Services](screenshots/services.png)
